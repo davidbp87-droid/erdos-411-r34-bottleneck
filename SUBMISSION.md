@@ -26,7 +26,7 @@ assuming p≤10^5000), both >4p/(3p−1)≈1.333333. Small p (7, 23, and
 Package: README.md (full proof), verify.py (exact checks, ~11 s),
 tests.py (independent sanity/brute-force checks), AUDIT.md
 (adversarial self-audit; no independent reviewer was available).
-Repo: TO_FILL_AFTER_PUBLISH
+Repo: https://github.com/davidbp87-droid/erdos-411-r34-bottleneck commit b24d56f
 
 What is not claimed: #411 is not solved; r=3 and r=4 are not ruled
 out; no prize. Novelty: no stronger r=3/4 bound found in searches on
